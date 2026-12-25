@@ -1,0 +1,17 @@
+
+KEY BUSINESS INSIGHTS - SUPERSTORE DATASET
+
+1. Overall Sales Performance:
+Total sales generated were $2,297,200.86.
+
+2. Overall Profitability:
+The business generated a total profit of $286,397.02.
+
+3. Top Sales Category:
+Technology recorded the highest total sales among all product categories.
+
+4. Top Performing Region:
+The West region generated the highest total sales.
+
+5. Most Profitable Category:
+Technology generated the highest total profit among all product categories.
